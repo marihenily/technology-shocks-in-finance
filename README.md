@@ -1,10 +1,18 @@
 # Software Jobs at Banks and FinTechs
 
-*Working paper*
+*Working paper by Mariia Iankelevich*
 
 After ChatGPT, did banks and FinTechs keep growing while adding fewer developers?
 
 I've started with employment histories. For each workplace and month, I compare the share of lower-level starts in software with the corresponding share in other jobs. I then ask whether that gap changed more at FinTechs than at banks after ChatGPT became publicly available.
+
+I designed the study, built the employment panel, and estimated the models.
+
+## Employment patterns
+
+![Monthly lower-level shares in software and other jobs at banks and FinTechs, 2021–2025](software_staffing_shares.png)
+
+*Figure 2 from the December working paper. The panels show the monthly share of recorded starts at Revelio levels 1–2 among starts with a known level. Both occupation groups use the same workplaces and weights within each sector and month. The dashed line marks the public release of ChatGPT. The shares are shown before regression adjustments.*
 
 Next I'll link employers to financial accounts to see whether developer headcount and revenue moved together within the same firms.
 
