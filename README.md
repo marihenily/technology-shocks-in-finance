@@ -1,6 +1,6 @@
 # Software Jobs at Banks and FinTechs
 
-*MRes thesis in progress, Esade*
+*Working paper*
 
 After ChatGPT, did banks and FinTechs keep growing while adding fewer developers?
 
