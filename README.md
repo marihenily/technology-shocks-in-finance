@@ -2,9 +2,11 @@
 
 *Mariia Iankelevich · Working paper · European employment histories, 2021–2025*
 
-For every 100 software jobs people started, how many were junior roles? After ChatGPT’s release, the junior share fell **9.69 percentage points more at fintechs than at banks**. In other jobs at the same workplaces, the corresponding decline was 2.88 points.
+After ChatGPT’s release, the junior share of software job starts fell **9.69 percentage points more at fintechs than at banks**. A funding squeeze at fintechs could have produced a pattern like that even if no programmer had ever used ChatGPT.
 
-That leaves **−6.81 percentage points** for software relative to other jobs (95% confidence interval −11.70 to −1.92). Allowing fintechs a separate trend brings the estimate closer to zero. I do not observe when each employer began using AI.
+So I looked at the other jobs people started in the same workplaces and months. The junior share fell more at fintechs there too, by 2.88 points.
+
+Subtracting that decline leaves **−6.81 percentage points** for software (95% confidence interval −11.70 to −1.92). Allowing fintechs a separate trend brings the estimate closer to zero. I can observe the release date of ChatGPT, but the employment records don’t tell me when firms began using it.
 
 [Compare the two groups](https://marihenily.github.io/marihenily/#finance) · [Check the numbers](#check-the-numbers) · [Data and definitions](results/README.md)
 
@@ -29,7 +31,7 @@ The 11 earlier coefficients have a joint Wald statistic of 11.69 on 11 degrees o
 
 </details>
 
-## How much depends on the assumptions?
+## Trends and job titles
 
 ![The main estimate is minus 6.81 points. With a separate fintech trend it is minus 2.96, and using job titles it is plus 1.48. Both of the latter intervals span zero.](sensitivity.png)
 
@@ -39,7 +41,7 @@ The 11 earlier coefficients have a joint Wald statistic of 11.69 on 11 degrees o
 
 A recorded start can be a new hire, a move within the firm or a profile update. I would separate changes of employer from internal moves and keep first appearances in the records as a third group. Another check would follow a roster fixed before the release and count months with any junior software start, including workplaces that stop adding developers.
 
-## Which records enter the comparison?
+## The workplaces in the comparison
 
 I followed 1,850 banks and 591 fintechs across 32 European countries. A workplace is an employer in one country. To calculate both shares, I need a start of known rank in each group at the same workplace that month. This leaves 639 banks and 401 fintechs, covering 98.5% of recorded software starts at banks and 85.3% at fintechs. The regressions use 15,641 workplace-months and 824 parent-company clusters.
 
